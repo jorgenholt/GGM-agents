@@ -17,10 +17,9 @@ Only one reached the human expert's result, and only at one of four gauges.
 The recurring failures were stopping too early, proposing physically implausible values, and diagnosing a problem correctly but then adjusting the wrong parameters.
 A peer-reviewed comparison with established optimisers reaches a mixed verdict: one of five LLMs outperformed them, and the other four did worse \citep{zhu2026large}.
 
-Other studies give the LLM a narrower role.
-In PetroGraph, agents organise the history matching of oil reservoirs while a conventional optimiser does the search \citep{samigullin2026multi}.
+A narrower role leaves the search to a conventional optimiser.
+In PetroGraph, agents organise the history matching of oil reservoirs and the optimiser searches \citep{samigullin2026multi}.
 The mismatch fell by 95\% on a small synthetic reservoir but by only 13\% on a real field, and the human checkpoints in its design were skipped in every reported experiment.
-Data2BEM similarly lets GPT-4-based agents build a building energy model and configure its calibration, which a genetic algorithm then performs \citep{lu2025automated}.
 
 Two points emerge.
 LLMs can take part in calibration, but the best results fall short of skilled experts on real models, and what is gained in model runs is lost in time and reproducibility.

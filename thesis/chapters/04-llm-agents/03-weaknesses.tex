@@ -8,7 +8,7 @@ Hallucinated references were also among the most common critical failures in the
 
 \textbf{Arithmetic.} Models are unreliable at calculation done in text.
 On grade-school mathematics problems, performance drops when only the numbers in a question are changed, and drops further when an irrelevant clause is added \citep{mirzadeh2024gsm}.
-Unit conversions, sums over nodes and shares that must add up to one should therefore be computed by code, which the tool-use work in Section 4.1 was designed to do \citep{gao2022pal}.
+Unit conversions, sums over nodes and shares that must add up to one should therefore be computed by code, which is what the tools of Section 4.1 are for \citep{gao2022pal}.
 
 \textbf{Long inputs.} Models with large context windows still use long inputs unevenly, and miss information placed in the middle of the input more often than at its start or end \citep{liu2024lost}.
 GGM's three workbooks hold tens of thousands of values (Table \ref{tab:ggm-inputs}), so pasting them into a prompt is no substitute for tools that read the cells a step needs.
@@ -16,7 +16,7 @@ GGM's three workbooks hold tens of thousands of values (Table \ref{tab:ggm-input
 \textbf{Agreeing too easily.} Training on human feedback rewards answers that people like, and models tend to agree with a view the user has stated, even when it is wrong \citep{sharma2023towards}.
 An agent asked to review a calibration the modeller is pleased with may confirm it rather than question it.
 
-\textbf{Knowing what it does not know.} Models are partly able to judge whether their own answers are correct \citep{kadavath2022language}, but people tend to trust a model's explanation more than its accuracy warrants, and longer explanations raise that trust whether or not the answer is right \citep{steyvers2025large}.
+\textbf{Knowing what it does not know.} Even where a model's own confidence is a fair guide to whether it is right, people tend to trust a model's explanation more than its accuracy warrants, and longer explanations raise that trust whether or not the answer is right \citep{steyvers2025large}.
 A fluent rationale for a parameter change is therefore not evidence that the change is sensible.
 
 \textbf{Non-determinism.} The same prompt can produce different answers, even with sampling set to be deterministic, mainly because the arithmetic on the provider's servers depends on how many requests are processed together \citep{he2025defeating}.
