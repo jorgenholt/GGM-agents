@@ -12,7 +12,7 @@ Figure \ref{fig:calibration} shows the loop.
 \end{figure}
 
 \textbf{The harness.} After every run, code computes a deviation report: for each country or region, how far production and consumption are from their reference values.
-The 2019 version of the model produced such reports, and the public Julia version does not (Section 3.4), so this is the first tool to write.
+The 2019 version of the model produced such reports, and the public Julia version does not (Section 3.4), so the system would need it before anything else.
 Code also applies the agent's proposed changes, rejects those outside set bounds, logs each change with its reason, and starts the next run on the local machine.
 The bounds come partly from the documentation, which states that capacity slack should be at least a few percent and not more than 7 to 10\% \citep[p.~28]{egging2019global}, and that elasticities are not adjusted in calibration \citep[p.~26]{egging2019global}.
 
