@@ -1,18 +1,17 @@
 \section{Contribution and structure}
 
 The contribution is a design and a plan for an AI agent system built around the GGM workflow, and the considerations that shape it.
-The design rests on an analysis of the workflow, informed by conversations with the people who develop and use GGM, that shows for each step what an agent could do, what ordinary code should do, and where a person should stay involved.
+The design rests on an analysis of the workflow, informed by regular meetings with two of the model's developers and a recorded working session with one of them, that shows for each step what an agent could do, what ordinary code should do, and where a person should stay involved.
 The proposed system has four agents, for the data, the scenario, the calibration and the results, that work alongside the analyst, propose each change with its reasons, source and confidence, and learn from the analyst's corrections.
-The design is assessed against explicit criteria: every number can be traced, nothing reaches the model unchecked, and calibration changes only with the analyst's approval.
 The plan sets out in what order the system should be built and how it should be evaluated.
 
 The analysis leads to three findings.
 First, the line between agent, code and person runs within the steps of the workflow rather than between them: most steps combine reading and judging unstructured material, which suits an agent, with computation, which belongs in code, and with decisions that stay with a person.
-Second, most of the effort lies in preparing the data, which is also where agents fit best.
+Second, most of the time goes into the projections and the calibration, which rest on judgment, while agents fit best in the infrastructure data, which are mostly collected facts; in the projections and the calibration an agent can prepare and diagnose, but not decide.
 Third, calibration is where agent support reaches a limit the literature has not examined: an agent can diagnose deviations and propose changes, but because the parameters carry economic meaning and are not pinned down by the data, accepting a calibration remains an economic judgment for a person.
 The principles behind the design, that every number comes from a source, a reviewed function or a model run, that confidence directs the analyst's attention, and that corrections are kept as lessons, do not depend on GGM and could carry over to other policy models maintained by small teams.
 
 Chapter 2 reviews the literature and states the gap.
 Chapter 3 describes GGM and its workflow, and Chapter 4 what LLM agents can and cannot do.
-Chapter 5, the core of the thesis, brings the two together: it first analyses where the work in the workflow lies, then describes the proposed system and how it works with the analyst, assesses it against the criteria, and ends with an example, a study of a closed Strait of Hormuz followed through the system.
+Chapter 5, the core of the thesis, brings the two together: it first analyses where the work in the workflow lies, then describes the proposed system and how it works with the analyst, and ends with an example, a study of a closed Strait of Hormuz followed through the system.
 Chapter 6 discusses the risks, what should not be automated and the limitations of the analysis, and sets out how the system should be built and evaluated.

@@ -2,27 +2,34 @@
 
 Models are offered in tiers.
 The largest models from the main providers are the most capable and the most expensive; smaller models from the same providers are cheaper and faster, and suit simple, high-volume steps; and open-weight models can be downloaded and run on one's own hardware.
-Table \ref{tab:model-prices} shows the list prices of one provider's three current tiers, as an indication of the order of magnitude.
+Table \ref{tab:model-prices} shows the list prices of the three current tiers from two providers, Anthropic and OpenAI, as an indication of the order of magnitude.
+These two are shown because they are among the main providers of closed models and their families line up tier for tier, each with a largest, a middle and a smallest model at published prices.
+Set side by side, they show that the tier matters far more for cost than the provider: the middle and smallest tiers are priced identically, the largest models differ by a factor of two, and the largest model in either family costs forty to eighty times as much as the smallest.
 Prices are quoted per million tokens, a token being roughly three quarters of an English word, and output costs several times as much as input.
 
 \begin{table}[htbp]
 \centering
 \small
-\caption{List prices of one provider's models, October 2026, in US dollars per million tokens; the smallest model's prices apply to inputs up to 100,000 tokens \citep{anthropic2026pricing}.}
+\caption{List prices of two providers' current models, in US dollars per million tokens, for standard requests: Anthropic in October 2026, for inputs up to 100,000 tokens on the smallest model \citep{anthropic2026pricing}, and OpenAI in November 2026, for inputs up to 272,000 tokens \citep{openai2026pricing}.}
 \label{tab:model-prices}
-\begin{tabularx}{\textwidth}{@{}Xrrr@{}}
+\begin{tabularx}{\textwidth}{@{}lXrr@{}}
 \toprule
-\textbf{Model} & \textbf{Input} & \textbf{Output} & \textbf{Context window} \\
+\textbf{Tier} & \textbf{Model} & \textbf{Input} & \textbf{Output} \\
 \midrule
-Claude Opus 5.5 (largest) & 4.00 & 20.00 & 1M tokens \\
-Claude Sonnet 5.5 (middle) & 2.00 & 10.00 & 1M tokens \\
-Claude Haiku 5.5 (smallest) & 0.10 & 0.50 & 1M tokens \\
+Largest & Claude Opus 5.5 & 4.00 & 20.00 \\
+ & GPT-6.2 Astra & 8.00 & 40.00 \\
+\tabsep
+Middle & Claude Sonnet 5.5 & 2.00 & 10.00 \\
+ & GPT-6.2 Sol & 2.00 & 10.00 \\
+\tabsep
+Smallest & Claude Haiku 5.5 & 0.10 & 0.50 \\
+ & GPT-6 Luna & 0.10 & 0.50 \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
 At these prices, a single model call is cheap.
-A call that reads 50,000 tokens, roughly a hundred pages of text, and writes 5,000 costs about 30 cents with the largest model.
+A call that reads 50,000 tokens, roughly a hundred pages of text, and writes 5,000 costs about 30 cents with Anthropic's largest model and about 60 cents with OpenAI's.
 Agents are more expensive than single calls, because each turn of the loop sends the growing history back to the model, and multi-agent systems more so, at about fifteen times the tokens of a chat in the case cited in Section 4.1 \citep{anthropic2025we}.
 Reported costs are nonetheless small: an agent framework for power-system simulation completed each simulation for about \$0.014 in tokens \citep{jia2025enhancing}.
 Against several days of an experienced analyst's time per calibration (Section 3.5), the token cost of an agent is unlikely to be what decides whether it is worth using.
